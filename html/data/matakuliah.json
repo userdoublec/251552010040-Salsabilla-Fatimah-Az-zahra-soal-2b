@@ -1,0 +1,11 @@
+{
+  "jurusan": "Teknik Informatika",
+  "semester": "Genap 2025/2026",
+  "jadwal": [
+    { "matakuliah": "Networking and Cloud Computing", "dosen": "Mr. Na Hwa-jin", "hari": "Senin", "jam": "08:00 - 10:00", "ruang": "A101" },
+    { "matakuliah": "Aljabar Linier", "dosen": "Mrs. Im Han-rin", "hari": "Selasa", "jam": "10:00 - 12:00", "ruang": "B202" },
+    { "matakuliah": "Sistem Operasi", "dosen": "Mr. Bong Geun-dae", "hari": "Rabu", "jam": "13:00 - 15:00", "ruang": "C303" },
+    { "matakuliah": "Bahasa Inggris", "dosen": "Mr. Kim Do-hyeon", "hari": "Kamis", "jam": "08:00 - 10:00", "ruang": "D404" },
+    { "matakuliah": "Statistika dan Probabilitas", "dosen": "Mrs. Song Si-an", "hari": "Jumat", "jam": "13:00 - 15:00", "ruang": "C303" }
+  ]
+}

@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        KAMPUS_PLACEHOLDER: "Universitas Tazkia"
+        JURUSAN_PLACEHOLDER: "Teknik Informatika"
+        SEMESTER_PLACEHOLDER: "Genap 2025-2026"  # Ganti slash jadi dash
+    ports:
+      - "8080:80"
+    volumes:
+      - ./html/data/matakuliah.json:/usr/share/nginx/html/data/matakuliah.json
+    secrets:
+      - username
+      - password
+
+secrets:
+  username:
+    file: ./secrets/username.txt
+  password:
+    file: ./secrets/password.txt
